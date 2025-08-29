@@ -1,0 +1,9 @@
+requests
+pandas
+numpy
+streamlit
+matplotlib
+statsmodels
+scikit-learn
+tensorflow
+prophet
